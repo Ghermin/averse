@@ -8,7 +8,9 @@
   - deux polices pour tout le playground, pas une de plus : Bricolage Grotesque (--pg-font)
     pour le texte et les titres, JetBrains Mono (--pg-mono) pour le bandeau, les kickers,
     les puces et le code. Chaque page les charge avec ce lien :
-    https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=JetBrains+Mono:wght@400;500;600&display=swap
+    https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=JetBrains+Mono:wght@400;500;600&display=swap
+    (sans l'axe de largeur « wdth » : la police pèse 78 Ko au lieu de 131. Seule une page qui écrit en
+    caractères étroits, avec font-stretch, le demande : opsz,wdth,wght@12..96,75..100,200..800) ;
   - chaque page a ses couleurs, celles du dégradé de son icône : --pg-accent / --pg-accent-2
     (le dégradé des boutons), plus des neutres teintés (--pg-bg, --pg-surface…) redéfinis
     après ce fichier. Pas d'autre couleur décorative ; une couleur d'état seulement si elle
